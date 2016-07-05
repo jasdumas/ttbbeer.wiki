@@ -8,9 +8,8 @@
 1. Advocate for accurate and open government data sets in usable formats (csv not PDF)
 
 
-#### Interesting Links
+#### Interesting Beer Analytics Links
 
-* [https://www.data.gov/](https://www.data.gov/)
 * [http://www.craftbeeranalytics.com/beer-data.html](http://www.craftbeeranalytics.com/beer-data.html)
 * [http://weissbeerger.com/](http://weissbeerger.com/)
 * [Inc.com: On a Mission to Make Sure You Never Run Out of Beer](http://www.inc.com/doug-cantor/steadyserv-ikeg-beer-analytics-for-bars.html)
